@@ -1,0 +1,3 @@
+Geography,Tenure,Activity,Customers,Departures,Retained,Rate,Contribution,Small
+Demo,1,Active,80,8,72,0.1,0.5714285714285714,False
+Demo,1,Inactive,20,6,14,0.3,0.42857142857142855,True

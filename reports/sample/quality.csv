@@ -1,0 +1,14 @@
+Check,Count
+rows,100
+missing_id,0
+duplicate_rows,0
+conflicting_outcomes,0
+quarantined_ids,0
+unknown_outcomes,0
+zero_balance,100
+missing_balance,0
+invalid_IsActiveMember,0
+invalid_Tenure,0
+invalid_NumOfProducts,0
+missing_region,0
+included,100

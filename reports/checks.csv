@@ -1,0 +1,32 @@
+Check,Expected,Actual,Passed
+Unique keys,10000,10000,True
+Activity count,10000,10000,True
+Activity exits,2037,2037,True
+Activity contribution,1,1.0,True
+Geography count,10000,10000,True
+Geography exits,2037,2037,True
+Geography contribution,1,1.0,True
+NumOfProducts count,10000,10000,True
+NumOfProducts exits,2037,2037,True
+NumOfProducts contribution,1,1.0,True
+NumOfProducts_Activity count,10000,10000,True
+NumOfProducts_Activity exits,2037,2037,True
+NumOfProducts_Activity contribution,1,1.0,True
+Geography_Activity count,10000,10000,True
+Geography_Activity exits,2037,2037,True
+Geography_Activity contribution,1,1.0,True
+Tenure_Activity count,10000,10000,True
+Tenure_Activity exits,2037,2037,True
+Tenure_Activity contribution,1,1.0,True
+Geography_Tenure_Activity count,10000,10000,True
+Geography_Tenure_Activity exits,2037,2037,True
+Geography_Tenure_Activity contribution,1,1.0,True
+France exits,810,810,True
+France reconciliation,5014,5014,True
+Germany exits,814,814,True
+Germany reconciliation,2509,2509,True
+Spain exits,413,413,True
+Spain reconciliation,2477,2477,True
+Extract rate,0.2037,0.2037,True
+Pilot exits,924,924,True
+Small active group,True,True,True
