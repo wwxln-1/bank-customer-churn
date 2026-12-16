@@ -10,3 +10,8 @@ __pycache__/
 .local/
 *.pbix.bak
 ~$*
+
+dashboard/Banking/*.pbix
+dashboard/churn.pbip
+dashboard/churn.Report/
+dashboard/churn.SemanticModel/

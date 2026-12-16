@@ -1,0 +1,10 @@
+DEFINE
+    MEASURE 'Customers'[Customers] = DISTINCTCOUNT(Customers[CustomerKey])
+    MEASURE 'Customers'[Departures] = SUM(Customers[Exited])
+    MEASURE 'Customers'[Retained] = [Customers] - [Departures]
+    MEASURE 'Customers'[Churn] = DIVIDE([Departures], [Customers])
+    MEASURE 'Customers'[Gap pp] = VAR I = CALCULATE([Churn], Customers[Activity] = "Inactive") VAR A = CALCULATE([Churn], Customers[Activity] = "Active") RETURN IF(NOT ISBLANK(I) && NOT ISBLANK(A), 100 * (I - A))
+    MEASURE 'Customers'[Contribution] = DIVIDE([Departures], CALCULATE([Departures], ALLSELECTED(Customers)))
+    MEASURE 'Customers'[Sample size] = IF([Customers] > 0 && [Customers] < 30, "Kichik guruh")
+    MEASURE 'Customers'[Group profile] = IF([Customers] > 0, FORMAT([Customers], "#,0") & "   /   " & FORMAT([Churn], "0.00%") & IF([Customers] < 30, "   Kichik guruh", ""))
+EVALUATE SUMMARIZECOLUMNS(Customers[NumOfProducts], Customers[Activity], "N", [Customers], "Left", [Departures], "Rate", [Churn])
