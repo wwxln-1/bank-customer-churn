@@ -1,0 +1,4 @@
+Group,Customers,Departures,Rate,Small
+Active,80,8,0.1,False
+Inactive,20,6,0.3,True
+Total,100,14,0.14,False

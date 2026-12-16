@@ -1,0 +1,12 @@
+data/raw/
+data/processed/
+.venv/
+.env*
+__pycache__/
+.ipynb_checkpoints/
+.pbi/
+*.tmp
+*.log
+.local/
+*.pbix.bak
+~$*
